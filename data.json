@@ -2,7 +2,7 @@
  "title": "X Digest Board",
  "date": "2026-11-30",
  "timezone": "Europe/Moscow",
- "updated": "2026-12-01T14:05:25+03:00",
+ "updated": "2026-12-01T14:10:54+03:00",
  "hits": [
   {
    "display_name": "beamnxw ./",
@@ -460,14 +460,17 @@
    "full_text": "who tf uploaded every free trading system\n\nhttps://t.co/gQyIlTJcJD\n\nsave rn",
    "metrics_note": "exact metrics from x connector API (impression_count) at fetch time 2026-12-01 afternoon MSK",
    "hook": "who tf uploaded every free trading system",
-   "draft_en": "Someone posted every free trading system in one place. Save it now.",
+   "draft_en": "Someone posted every free trading system in one place. Save it now if you collect these bots.",
    "video_tip": "Static card of the free trading-systems dump with a save-rn stamp. 8s.",
+   "draft_keywords": [
+    "bots"
+   ],
    "original_en": "who tf uploaded every free trading system\n\nsave rn",
    "board_rank": 8,
    "draft_check": {
     "rules": "v4",
-    "g4_overlap": 0.111,
-    "word_overlap": 0.667,
+    "g4_overlap": 0.071,
+    "word_overlap": 0.5,
     "max_copied_run": 4
    },
    "top10_rank": 8,
@@ -486,7 +489,6 @@
    "views_first": 26137,
    "first_at": "2026-12-01T13:38:28+03:00",
    "growth_since_first": 632,
-   "draft_keywords": [],
    "why_hit": {
     "trend_match": 0,
     "verdict": "совпадение/другое",
@@ -12516,7 +12518,7 @@
   "handle": "@thegreatest_sv",
   "start": "2026-10-24",
   "end": "2026-10-31",
-  "updated": "2026-12-01T14:05+03:00",
+  "updated": "2026-12-01T14:10+03:00",
   "content_day": "2026-11-30",
   "baseline": {
    "median": 13856,
@@ -12630,7 +12632,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 910.8,
+    "age_h": 910.9,
     "mature": true,
     "date": "24.10 15:19"
    },
@@ -12736,7 +12738,7 @@
     "label": "тренд",
     "declared": "тренд",
     "declared_note": "первый пост эксперимента (24.10): Kimi K3.1 Pro vs Claude Opus 5.5 - сравнение дизайна",
-    "age_h": 907.9,
+    "age_h": 908.0,
     "mature": true,
     "date": "24.10 18:11"
    },
@@ -12841,7 +12843,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 904.7,
+    "age_h": 904.8,
     "mature": true,
     "date": "24.10 21:22"
    },
@@ -12944,7 +12946,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 887.0,
+    "age_h": 887.1,
     "mature": true,
     "date": "25.10 15:03"
    },
@@ -13047,7 +13049,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 883.6,
+    "age_h": 883.7,
     "mature": true,
     "date": "25.10 18:27"
    },
@@ -13150,7 +13152,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 880.9,
+    "age_h": 881.0,
     "mature": true,
     "date": "25.10 21:11"
    },
@@ -13207,7 +13209,7 @@
     "label": "не тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 865.5,
+    "age_h": 865.6,
     "mature": true,
     "date": "26.10 12:32"
    },
@@ -13308,7 +13310,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 862.8,
+    "age_h": 862.9,
     "mature": true,
     "date": "26.10 15:19"
    },
@@ -13409,7 +13411,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 859.7,
+    "age_h": 859.8,
     "mature": true,
     "date": "26.10 18:21"
    },
@@ -13511,7 +13513,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 856.7,
+    "age_h": 856.8,
     "mature": true,
     "date": "26.10 21:21"
    },
@@ -13608,7 +13610,7 @@
     "label": "не тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 839.0,
+    "age_h": 839.1,
     "mature": true,
     "date": "27.10 15:04"
    },
@@ -13707,7 +13709,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 835.9,
+    "age_h": 836.0,
     "mature": true,
     "date": "27.10 18:13"
    },
@@ -13806,7 +13808,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 833.0,
+    "age_h": 833.1,
     "mature": true,
     "date": "27.10 21:06"
    },
@@ -13904,7 +13906,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 814.8,
+    "age_h": 814.9,
     "mature": true,
     "date": "28.10 15:19"
    },
@@ -14000,7 +14002,7 @@
     "label": "не тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 811.9,
+    "age_h": 812.0,
     "mature": true,
     "date": "28.10 18:13"
    },
@@ -14098,7 +14100,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 808.7,
+    "age_h": 808.8,
     "mature": true,
     "date": "28.10 21:22"
    },
@@ -14192,7 +14194,7 @@
     "label": "не тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 790.8,
+    "age_h": 790.9,
     "mature": true,
     "date": "29.10 15:14"
    },
@@ -14288,7 +14290,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 787.3,
+    "age_h": 787.4,
     "mature": true,
     "date": "29.10 18:44"
    },
@@ -14384,7 +14386,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 784.4,
+    "age_h": 784.5,
     "mature": true,
     "date": "29.10 21:41"
    },
@@ -14479,7 +14481,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 766.8,
+    "age_h": 766.9,
     "mature": true,
     "date": "30.10 15:17"
    },
@@ -14573,7 +14575,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 763.6,
+    "age_h": 763.7,
     "mature": true,
     "date": "30.10 18:27"
    },
@@ -14665,7 +14667,7 @@
     "label": "не тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 760.2,
+    "age_h": 760.3,
     "mature": true,
     "date": "30.10 21:51"
    },
@@ -14757,7 +14759,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 743.6,
+    "age_h": 743.7,
     "mature": true,
     "date": "31.10 14:29"
    },
