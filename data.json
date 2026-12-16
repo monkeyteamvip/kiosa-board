@@ -2,7 +2,7 @@
  "title": "X Digest Board",
  "date": "2026-12-15",
  "timezone": "Europe/Moscow",
- "updated": "2026-12-16T10:58:09+03:00",
+ "updated": "2026-12-16T11:00:10+03:00",
  "hits": [
   {
    "display_name": "beamnxw ./",
@@ -11553,7 +11553,7 @@
   "handle": "@thegreatest_sv",
   "start": "2026-10-24",
   "end": "2026-10-31",
-  "updated": "2026-12-16T10:58+03:00",
+  "updated": "2026-12-16T11:00+03:00",
   "content_day": "2026-12-15",
   "baseline": {
    "median": 13884,
@@ -12029,7 +12029,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1243.9,
+    "age_h": 1244.0,
     "mature": true,
     "date": "25.10 15:03"
    },
@@ -12144,7 +12144,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1240.5,
+    "age_h": 1240.6,
     "mature": true,
     "date": "25.10 18:27"
    },
@@ -12321,7 +12321,7 @@
     "label": "не тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1222.4,
+    "age_h": 1222.5,
     "mature": true,
     "date": "26.10 12:32"
    },
@@ -12547,7 +12547,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1216.6,
+    "age_h": 1216.7,
     "mature": true,
     "date": "26.10 18:21"
    },
@@ -12661,7 +12661,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1213.6,
+    "age_h": 1213.7,
     "mature": true,
     "date": "26.10 21:21"
    },
@@ -13102,7 +13102,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1171.6,
+    "age_h": 1171.7,
     "mature": true,
     "date": "28.10 15:19"
    },
@@ -13426,7 +13426,7 @@
     "label": "не тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1147.7,
+    "age_h": 1147.8,
     "mature": true,
     "date": "29.10 15:14"
    },
@@ -13534,7 +13534,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1144.2,
+    "age_h": 1144.3,
     "mature": true,
     "date": "29.10 18:44"
    },
@@ -13855,7 +13855,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1120.5,
+    "age_h": 1120.6,
     "mature": true,
     "date": "30.10 18:27"
    },
@@ -14167,7 +14167,7 @@
     "label": "не тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1094.2,
+    "age_h": 1094.3,
     "mature": true,
     "date": "31.10 20:44"
    }
