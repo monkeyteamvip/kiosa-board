@@ -2,7 +2,7 @@
  "title": "X Digest Board",
  "date": "2026-12-16",
  "timezone": "Europe/Moscow",
- "updated": "2026-12-17T11:00:27+03:00",
+ "updated": "2026-12-17T11:04:00+03:00",
  "hits": [
   {
    "display_name": "leopardracer",
@@ -9698,8 +9698,8 @@
     "name": "Gemini 4 Neon и Antigravity",
     "keywords": [
      "Google",
-     "Skills",
      "Gemini 4 Neon",
+     "Skills",
      "Antigravity"
     ],
     "posts_24h": 5,
@@ -9776,8 +9776,8 @@
    {
     "name": "Безопасность и политика ИИ",
     "keywords": [
-     "Ukraine",
      "Meta AI",
+     "Ukraine",
      "Russian"
     ],
     "posts_24h": 3,
@@ -11403,7 +11403,7 @@
   "handle": "@thegreatest_sv",
   "start": "2026-10-24",
   "end": "2026-10-31",
-  "updated": "2026-12-17T11:00+03:00",
+  "updated": "2026-12-17T11:04+03:00",
   "content_day": "2026-12-16",
   "baseline": {
    "median": 13884,
@@ -11531,7 +11531,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1291.7,
+    "age_h": 1291.8,
     "mature": true,
     "date": "24.10 15:19"
    },
@@ -11651,7 +11651,7 @@
     "label": "тренд",
     "declared": "тренд",
     "declared_note": "первый пост эксперимента (24.10): Kimi K3.1 Pro vs Claude Opus 5.5 - сравнение дизайна",
-    "age_h": 1288.8,
+    "age_h": 1288.9,
     "mature": true,
     "date": "24.10 18:11"
    },
@@ -11770,7 +11770,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1285.6,
+    "age_h": 1285.7,
     "mature": true,
     "date": "24.10 21:22"
    },
@@ -12121,7 +12121,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1261.8,
+    "age_h": 1261.9,
     "mature": true,
     "date": "25.10 21:11"
    },
@@ -12299,7 +12299,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1243.7,
+    "age_h": 1243.8,
     "mature": true,
     "date": "26.10 15:19"
    },
@@ -12641,7 +12641,7 @@
     "label": "не тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1219.9,
+    "age_h": 1220.0,
     "mature": true,
     "date": "27.10 15:04"
    },
@@ -12754,7 +12754,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1216.8,
+    "age_h": 1216.9,
     "mature": true,
     "date": "27.10 18:13"
    },
@@ -12867,7 +12867,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1213.9,
+    "age_h": 1214.0,
     "mature": true,
     "date": "27.10 21:06"
    },
@@ -13089,7 +13089,7 @@
     "label": "не тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1192.8,
+    "age_h": 1192.9,
     "mature": true,
     "date": "28.10 18:13"
    },
@@ -13201,7 +13201,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1189.6,
+    "age_h": 1189.7,
     "mature": true,
     "date": "28.10 21:22"
    },
@@ -13529,7 +13529,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1165.3,
+    "age_h": 1165.4,
     "mature": true,
     "date": "29.10 21:41"
    },
@@ -13638,7 +13638,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1147.7,
+    "age_h": 1147.8,
     "mature": true,
     "date": "30.10 15:17"
    },
@@ -13958,7 +13958,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1124.5,
+    "age_h": 1124.6,
     "mature": true,
     "date": "31.10 14:29"
    },
