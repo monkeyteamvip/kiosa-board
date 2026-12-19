@@ -2,7 +2,7 @@
  "title": "X Digest Board",
  "date": "2026-12-18",
  "timezone": "Europe/Moscow",
- "updated": "2026-12-19T10:55:40+03:00",
+ "updated": "2026-12-19T10:56:49+03:00",
  "hits": [
   {
    "display_name": "Carver",
@@ -12448,7 +12448,7 @@
   "handle": "@thegreatest_sv",
   "start": "2026-10-24",
   "end": "2026-10-31",
-  "updated": "2026-12-19T10:55+03:00",
+  "updated": "2026-12-19T10:56+03:00",
   "content_day": "2026-12-18",
   "baseline": {
    "median": 13890,
@@ -12704,7 +12704,7 @@
     "label": "тренд",
     "declared": "тренд",
     "declared_note": "первый пост эксперимента (24.10): Kimi K3.1 Pro vs Claude Opus 5.5 - сравнение дизайна",
-    "age_h": 1336.7,
+    "age_h": 1336.8,
     "mature": true,
     "date": "24.10 18:11"
    },
@@ -13190,7 +13190,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1309.7,
+    "age_h": 1309.8,
     "mature": true,
     "date": "25.10 21:11"
    },
@@ -14648,7 +14648,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1213.2,
+    "age_h": 1213.3,
     "mature": true,
     "date": "29.10 21:41"
    },
@@ -14761,7 +14761,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1195.6,
+    "age_h": 1195.7,
     "mature": true,
     "date": "30.10 15:17"
    },
@@ -15093,7 +15093,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1172.4,
+    "age_h": 1172.5,
     "mature": true,
     "date": "31.10 14:29"
    },
