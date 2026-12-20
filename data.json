@@ -2,7 +2,7 @@
  "title": "X Digest Board",
  "date": "2026-12-19",
  "timezone": "Europe/Moscow",
- "updated": "2026-12-20T10:54:12+03:00",
+ "updated": "2026-12-20T10:55:07+03:00",
  "hits": [
   {
    "display_name": "SCOTTY BEAM",
@@ -10526,8 +10526,8 @@
     "name": "Prompt injection и безопасность AI-агентов",
     "keywords": [
      "agent",
-     "MCP",
-     "AI agents"
+     "AI agents",
+     "MCP"
     ],
     "posts_24h": 11,
     "posts_48h": 26,
@@ -10682,8 +10682,8 @@
    {
     "name": "AI-видео нового поколения: Seedance 2.6 на CapCut",
     "keywords": [
-     "CapCut",
      "Seedance 2.6",
+     "CapCut",
      "AI video",
      "3D choreography"
     ],
@@ -12678,7 +12678,7 @@
   "handle": "@thegreatest_sv",
   "start": "2026-10-24",
   "end": "2026-10-31",
-  "updated": "2026-12-20T10:54+03:00",
+  "updated": "2026-12-20T10:55+03:00",
   "content_day": "2026-12-19",
   "baseline": {
    "median": 13890,
@@ -13063,7 +13063,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1357.5,
+    "age_h": 1357.6,
     "mature": true,
     "date": "24.10 21:22"
    },
@@ -14569,7 +14569,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1261.5,
+    "age_h": 1261.6,
     "mature": true,
     "date": "28.10 21:22"
    },
