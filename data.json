@@ -2,7 +2,7 @@
  "title": "X Digest Board",
  "date": "2026-12-20",
  "timezone": "Europe/Moscow",
- "updated": "2026-12-21T11:03:53+03:00",
+ "updated": "2026-12-21T11:04:51+03:00",
  "hits": [
   {
    "display_name": "Carver",
@@ -10212,8 +10212,8 @@
     "name": "Claude / Claude Code",
     "keywords": [
      "Claude",
-     "Anthropic",
      "skills",
+     "Anthropic",
      "Claude Code",
      "MCP",
      "ChatGPT"
@@ -10254,11 +10254,11 @@
     "name": "model / Haiku 5.5 swarms",
     "keywords": [
      "model",
+     "Code setup around",
      "Opus reviews",
      "Sonnet 5.5",
-     "SKILL.md files",
      "Haiku 5.5 swarms",
-     "Code setup around"
+     "SKILL.md files"
     ],
     "posts_24h": 8,
     "posts_48h": 21,
@@ -10337,8 +10337,8 @@
      "AI agent",
      "Harness engineering",
      "Agentic",
-     "asked GPT-6.3 Astra",
      "Agentic AI",
+     "asked GPT-6.3 Astra",
      "AI systems"
     ],
     "posts_24h": 6,
@@ -12240,7 +12240,7 @@
   "handle": "@thegreatest_sv",
   "start": "2026-10-24",
   "end": "2026-10-31",
-  "updated": "2026-12-21T11:03+03:00",
+  "updated": "2026-12-21T11:04+03:00",
   "content_day": "2026-12-20",
   "baseline": {
    "median": 13898,
@@ -12376,7 +12376,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1387.7,
+    "age_h": 1387.8,
     "mature": true,
     "date": "24.10 15:19"
    },
@@ -13196,7 +13196,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1339.7,
+    "age_h": 1339.8,
     "mature": true,
     "date": "26.10 15:19"
    },
@@ -13683,7 +13683,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1312.8,
+    "age_h": 1312.9,
     "mature": true,
     "date": "27.10 18:13"
    },
@@ -13924,7 +13924,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1291.7,
+    "age_h": 1291.8,
     "mature": true,
     "date": "28.10 15:19"
    },
@@ -14042,7 +14042,7 @@
     "label": "не тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1288.8,
+    "age_h": 1288.9,
     "mature": true,
     "date": "28.10 18:13"
    },
