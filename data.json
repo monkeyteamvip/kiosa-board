@@ -2,7 +2,7 @@
  "title": "X Digest Board",
  "date": "2026-12-22",
  "timezone": "Europe/Moscow",
- "updated": "2026-12-23T10:54:14+03:00",
+ "updated": "2026-12-23T10:55:21+03:00",
  "hits": [
   {
    "display_name": "codila",
@@ -10963,8 +10963,8 @@
     "keywords": [
      "video",
      "GitHub",
-     "GitHub repos",
      "AI video",
+     "GitHub repos",
      "Nano Banana"
     ],
     "posts_24h": 3,
@@ -11041,8 +11041,8 @@
     "name": "Anthropic / workflows",
     "keywords": [
      "Anthropic",
-     "CEO",
      "workflows",
+     "CEO",
      "orchestration"
     ],
     "posts_24h": 4,
@@ -11080,8 +11080,8 @@
    {
     "name": "Grok / Bot",
     "keywords": [
-     "Grok",
-     "Bot"
+     "Bot",
+     "Grok"
     ],
     "posts_24h": 3,
     "posts_48h": 8,
@@ -13010,7 +13010,7 @@
   "handle": "@thegreatest_sv",
   "start": "2026-10-24",
   "end": "2026-10-31",
-  "updated": "2026-12-23T10:54+03:00",
+  "updated": "2026-12-23T10:55+03:00",
   "content_day": "2026-12-22",
   "baseline": {
    "median": 13898,
@@ -13413,7 +13413,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1429.5,
+    "age_h": 1429.6,
     "mature": true,
     "date": "24.10 21:22"
    },
@@ -14374,7 +14374,7 @@
     "label": "не тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1363.8,
+    "age_h": 1363.9,
     "mature": true,
     "date": "27.10 15:04"
    },
@@ -14994,7 +14994,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1333.5,
+    "age_h": 1333.6,
     "mature": true,
     "date": "28.10 21:22"
    },
