@@ -2,7 +2,7 @@
  "title": "X Digest Board",
  "date": "2026-12-24",
  "timezone": "Europe/Moscow",
- "updated": "2026-12-25T11:04:07+03:00",
+ "updated": "2026-12-25T11:05:05+03:00",
  "hits": [
   {
    "display_name": "shmidt",
@@ -9261,8 +9261,8 @@
     "name": "MCP / coding agents",
     "keywords": [
      "API",
-     "MCP",
      "LLM",
+     "MCP",
      "security",
      "coding agents",
      "Python"
@@ -9378,8 +9378,8 @@
    {
     "name": "GitHub repos / Grok Bot",
     "keywords": [
-     "Grok Bot",
-     "GitHub repos"
+     "GitHub repos",
+     "Grok Bot"
     ],
     "posts_24h": 1,
     "posts_48h": 7,
@@ -11109,7 +11109,7 @@
   "handle": "@thegreatest_sv",
   "start": "2026-10-24",
   "end": "2026-10-31",
-  "updated": "2026-12-25T11:04+03:00",
+  "updated": "2026-12-25T11:05+03:00",
   "content_day": "2026-12-24",
   "baseline": {
    "median": 13905,
@@ -12901,7 +12901,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1387.7,
+    "age_h": 1387.8,
     "mature": true,
     "date": "28.10 15:19"
    },
@@ -14146,7 +14146,7 @@
     "label": "не тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1310.3,
+    "age_h": 1310.4,
     "mature": true,
     "date": "31.10 20:44"
    }
