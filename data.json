@@ -2,7 +2,7 @@
  "title": "X Digest Board",
  "date": "2026-12-26",
  "timezone": "Europe/Moscow",
- "updated": "2026-12-27T11:03:44+03:00",
+ "updated": "2026-12-27T11:07:11+03:00",
  "hits": [
   {
    "display_name": "shmidt",
@@ -10643,8 +10643,8 @@
     "keywords": [
      "Grok Bot",
      "AI agents",
-     "Bots",
      "Elon Musk",
+     "Bots",
      "chatbots"
     ],
     "posts_24h": 8,
@@ -12690,7 +12690,7 @@
   "handle": "@thegreatest_sv",
   "start": "2026-10-24",
   "end": "2026-10-31",
-  "updated": "2026-12-27T11:03+03:00",
+  "updated": "2026-12-27T11:07+03:00",
   "content_day": "2026-12-26",
   "baseline": {
    "median": 13907,
@@ -12838,7 +12838,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1531.7,
+    "age_h": 1531.8,
     "mature": true,
     "date": "24.10 15:19"
    },
@@ -13117,7 +13117,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1525.7,
+    "age_h": 1525.8,
     "mature": true,
     "date": "24.10 21:22"
    },
@@ -13254,7 +13254,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1508.0,
+    "age_h": 1508.1,
     "mature": true,
     "date": "25.10 15:03"
    },
@@ -13391,7 +13391,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1504.6,
+    "age_h": 1504.7,
     "mature": true,
     "date": "25.10 18:27"
    },
@@ -13601,7 +13601,7 @@
     "label": "не тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1486.5,
+    "age_h": 1486.6,
     "mature": true,
     "date": "26.10 12:32"
    },
@@ -13736,7 +13736,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1483.7,
+    "age_h": 1483.8,
     "mature": true,
     "date": "26.10 15:19"
    },
@@ -13871,7 +13871,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1480.7,
+    "age_h": 1480.8,
     "mature": true,
     "date": "26.10 18:21"
    },
@@ -14007,7 +14007,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1477.7,
+    "age_h": 1477.8,
     "mature": true,
     "date": "26.10 21:21"
    },
@@ -14271,7 +14271,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1456.8,
+    "age_h": 1456.9,
     "mature": true,
     "date": "27.10 18:13"
    },
@@ -14536,7 +14536,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1435.7,
+    "age_h": 1435.8,
     "mature": true,
     "date": "28.10 15:19"
    },
@@ -14666,7 +14666,7 @@
     "label": "не тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1432.8,
+    "age_h": 1432.9,
     "mature": true,
     "date": "28.10 18:13"
    },
@@ -14798,7 +14798,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1429.7,
+    "age_h": 1429.8,
     "mature": true,
     "date": "28.10 21:22"
    },
@@ -14926,7 +14926,7 @@
     "label": "не тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1411.8,
+    "age_h": 1411.9,
     "mature": true,
     "date": "29.10 15:14"
    },
@@ -15056,7 +15056,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1408.3,
+    "age_h": 1408.4,
     "mature": true,
     "date": "29.10 18:44"
    },
@@ -15443,7 +15443,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1384.6,
+    "age_h": 1384.7,
     "mature": true,
     "date": "30.10 18:27"
    },
@@ -15569,7 +15569,7 @@
     "label": "не тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1381.2,
+    "age_h": 1381.3,
     "mature": true,
     "date": "30.10 21:51"
    },
@@ -15821,7 +15821,7 @@
     "label": "не тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1358.3,
+    "age_h": 1358.4,
     "mature": true,
     "date": "31.10 20:44"
    }
