@@ -2,7 +2,7 @@
  "title": "X Digest Board",
  "date": "2026-12-27",
  "timezone": "Europe/Moscow",
- "updated": "2026-12-28T11:06:54+03:00",
+ "updated": "2026-12-28T11:07:27+03:00",
  "hits": [
   {
    "display_name": "zostaff",
@@ -12635,7 +12635,7 @@
   "handle": "@thegreatest_sv",
   "start": "2026-10-24",
   "end": "2026-10-31",
-  "updated": "2026-12-28T11:06+03:00",
+  "updated": "2026-12-28T11:07+03:00",
   "content_day": "2026-12-27",
   "baseline": {
    "median": 13914,
@@ -13068,7 +13068,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1549.7,
+    "age_h": 1549.8,
     "mature": true,
     "date": "24.10 21:22"
    },
@@ -14104,7 +14104,7 @@
     "label": "не тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1484.0,
+    "age_h": 1484.1,
     "mature": true,
     "date": "27.10 15:04"
    },
@@ -14774,7 +14774,7 @@
     "label": "тренд",
     "declared": null,
     "declared_note": null,
-    "age_h": 1453.7,
+    "age_h": 1453.8,
     "mature": true,
     "date": "28.10 21:22"
    },
